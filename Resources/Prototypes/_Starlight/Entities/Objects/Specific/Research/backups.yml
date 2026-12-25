@@ -1,0 +1,24 @@
+- type: entity
+  parent: [BaseItem]
+  id: ResearchBackupDecryptorAdmin
+  name: Admin Backup Decryption Tool
+  description: A magical tool that can break any encryption algorithm, the bane of cryptographers everywhere.
+  suffix: Uplink
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Research/backupdecryptoradmin.rsi
+  - type: BackupDecryptor
+    globalDecryptor: true
+    destroyedOnDecrypt: false
+  - type: Item
+
+- type: entity
+  parent: [BaseItem]
+  id: ResearchBackupDisk
+  name: R&D Server backup disk
+  description: Backup disk write description later
+  components:
+  - type: Sprite
+    sprite: Objects/Specific/Research/researchdisk.rsi
+    state: icon
+  - type: TechnologyBackup
